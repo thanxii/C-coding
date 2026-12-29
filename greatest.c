@@ -1,20 +1,20 @@
 #include<stdio.h>
 int main ()
 {
-int num1,num2,num3;
+int a,b,c;
 printf("Enter three num:");
-scanf("%f%f%f",&num1,&num2,&num3);
-if(num1>num2&&num1>num3)
+scanf("%f%f%f",&a,&b,&c);
+if(a>b&&a>c)
 {
-printf("The greatest num is num1");
+printf("The greatest num is a");
 }
-else if(num2>num1&&num2>num1)
+else if(b>a&&b>c)
 {
-printf("The greatest num is num2");
+printf("The greatest num is b");
 }
 else
 {
-printf("The greatest num is num3");
+printf("The greatest num is c");
 }
 return 0;
 }
